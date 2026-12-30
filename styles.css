@@ -113,9 +113,9 @@ body {
 /* ─── Headline ───────────────────────────────────────── */
 .headline {
   font-family: var(--font-display);
-  font-size: clamp(3rem, 5vw, 6.5rem);
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
   line-height: 1;
   color: var(--text);
 }
@@ -132,9 +132,10 @@ body {
 
 /* ─── Tagline ────────────────────────────────────────── */
 .tagline {
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 400;
   color: var(--muted);
+  opacity: 0.7;
   line-height: 1.7;
   max-width: 380px;
 }
@@ -152,14 +153,14 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.55rem 1.15rem;
+  padding: 0.65rem 1.35rem;
   border-radius: 6px;
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.03);
-  color: var(--muted);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
   font-family: var(--font-body);
   font-size: 0.9rem;
-  font-weight: 500;
+  font-weight: 600;
   text-decoration: none;
   transition: color 0.18s ease, border-color 0.18s ease, background 0.18s ease;
 }
@@ -208,18 +209,20 @@ body {
 
 .subtitle {
   font-family: 'Inter', sans-serif;
-  font-size: 1rem;
-  font-weight: 500;
-  letter-spacing: 0.05em;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  opacity: 0.6;
-  margin-top: -0.5rem;
+  color: var(--sage);
+  margin-top: -0.25rem;
 }
 
 .pitch {
-  font-family: var(--font-body);
-  font-size: 1.05rem;
-  font-weight: 400;
-  color: var(--muted);
-  margin-bottom: 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+  font-weight: 500;
+  color: var(--text);
+  opacity: 0.85;
+  max-width: 440px;
+  margin-bottom: 0.25rem;
 }
