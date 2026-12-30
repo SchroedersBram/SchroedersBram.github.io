@@ -204,5 +204,12 @@ body {
   text-transform: uppercase;
   opacity: 0.6;
   margin-top: -0.5rem;
-  margin-bottom: 1.5rem;
+}
+
+.pitch {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--muted);
+  margin-bottom: 1rem;
 }
