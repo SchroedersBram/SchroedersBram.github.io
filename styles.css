@@ -102,8 +102,8 @@ body {
 
 /* ─── Avatar ─────────────────────────────────────────── */
 .avatar {
-  width: 112px;
-  height: 112px;
+  width: 160px;
+  height: 160px;
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid rgba(200, 169, 110, 0.4);
