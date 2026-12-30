@@ -132,12 +132,12 @@ body {
 
 /* ─── Tagline ────────────────────────────────────────── */
 .tagline {
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 400;
   color: var(--muted);
-  opacity: 0.7;
+  opacity: 0.9;
   line-height: 1.7;
-  max-width: 380px;
+  max-width: 480px;
 }
 
 /* ─── Links ──────────────────────────────────────────── */
