@@ -100,6 +100,16 @@ body {
   50%       { opacity: 0.4; transform: scale(0.8); }
 }
 
+/* ─── Avatar ─────────────────────────────────────────── */
+.avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(200, 169, 110, 0.4);
+  box-shadow: 0 0 0 6px rgba(139, 168, 136, 0.08);
+}
+
 /* ─── Headline ───────────────────────────────────────── */
 .headline {
   font-family: var(--font-display);
